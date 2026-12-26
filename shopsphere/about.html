@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About ShopSphere — thoughtful design, everyday objects, and the story behind our collection.">
+  <title>About — ShopSphere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>Complimentary shipping on orders over $75</span>
+    <span class="announcement-dot">✦</span>
+    <span>Thoughtful finds, delivered to you</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ShopSphere home">
+      <span class="brand-mark">S</span>
+      <span>shop<span class="brand-light">sphere</span><small>THE EVERYDAY EDIT</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <a class="icon-btn account-btn" href="contact.html" aria-label="Account">♙</a>
+      <button class="icon-btn bag-btn" id="cartToggle" aria-label="Shopping bag">♧<span id="cartCount" class="count">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div class="search-strip" id="searchStrip">
+    <input id="searchInput" type="search" placeholder="Search products, brands and more…">
+    <button id="closeSearch" class="text-btn">Close</button>
+  </div>
+
+  <main class="page-main">
+    <section class="page-hero section-wrap">
+      <p class="eyebrow">OUR STORY</p>
+      <h1>Less, but <em>better</em><span>.</span></h1>
+      <p class="page-lead">We believe the things you use every day should feel anything but ordinary.</p>
+    </section>
+
+    <section class="about-split section-wrap">
+      <div class="about-image"></div>
+      <div class="about-copy">
+        <p class="eyebrow">THE BEGINNING</p>
+        <h2>Everyday objects.<br><em>Extraordinary</em> details.</h2>
+        <p>ShopSphere started with a simple idea: that the objects we live with should be useful, beautiful and made to last. We curate a small, thoughtful collection of technology, lifestyle and accessory pieces — each chosen for its quality, its design and the small joy it brings to a daily routine.</p>
+        <p>No endless aisles. No noise. Just a considered edit of things worth keeping.</p>
+      </div>
+    </section>
+
+    <section class="values section-wrap">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WHAT WE STAND FOR</p>
+          <h2>Our values<span>.</span></h2>
+        </div>
+      </div>
+      <div class="values-grid">
+        <div class="value-card">
+          <span class="value-icon">✧</span>
+          <h3>Considered quality</h3>
+          <p>Every product is chosen for how it feels, how it works and how long it lasts.</p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">↗</span>
+          <h3>Simple by design</h3>
+          <p>Clean forms, useful details and nothing you don't need.</p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">♡</span>
+          <h3>Human support</h3>
+          <p>Real people, ready to help, whenever you need a hand.</p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">♧</span>
+          <h3>Honest shipping</h3>
+          <p>Free over $75, with clear tracking from checkout to doorstep.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band">
+      <div class="section-wrap stats-band-inner">
+        <div><b>8+</b><span>Curated products</span></div>
+        <div><b>3</b><span>Categories</span></div>
+        <div><b>4.8★</b><span>Average rating</span></div>
+        <div><b>100%</b><span>Thoughtfully chosen</span></div>
+      </div>
+    </section>
+
+    <section class="cta-band section-wrap">
+      <div>
+        <p class="eyebrow">READY WHEN YOU ARE</p>
+        <h2>Explore the collection.</h2>
+      </div>
+      <a class="primary-btn" href="products.html">Shop all products ↗</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark">S</span>
+      <span>shop<span class="brand-light">sphere</span><small>THE EVERYDAY EDIT</small></span>
+    </a>
+    <p>Thoughtful finds for everyday living.</p>
+    <div class="footer-links">
+      <a href="products.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Store admin ↗</a>
+    </div>
+    <small>© 2026 ShopSphere. Demo storefront for portfolio use.</small>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Your bag <span id="drawerCount">(0)</span></h2>
+      </div>
+      <button class="close-btn" id="closeCart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>Subtotal</span><b id="cartSubtotal">$0.00</b></div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button class="primary-btn full-btn" id="checkoutBtn">Continue to checkout ↗</button>
+      <button class="text-btn continue-shopping" id="continueShopping">Continue shopping</button>
+    </div>
+  </aside>
+
+  <div class="modal-wrap" id="modalWrap">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="close-btn modal-close" id="modalClose">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

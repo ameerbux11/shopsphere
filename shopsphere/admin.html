@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopSphere Store Admin — manage products, orders and customers.">
+  <title>Store Admin — ShopSphere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="admin-body">
+  <main id="adminView" class="admin-view">
+    <aside class="admin-sidebar">
+      <a class="brand admin-brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>shop<span class="brand-light">sphere</span><small>STORE ADMIN</small></span>
+      </a>
+      <p class="side-label">WORKSPACE</p>
+      <a class="side-link selected" href="admin.html">▦ &nbsp; Overview</a>
+      <a class="side-link" href="products.html">◇ &nbsp; Products</a>
+      <a class="side-link" href="#admin-orders">▤ &nbsp; Orders</a>
+      <a class="side-link" href="#admin-customers">♙ &nbsp; Customers</a>
+      <a class="side-link" href="#admin-reports">▥ &nbsp; Reports</a>
+      <p class="side-label">PREFERENCES</p>
+      <a class="side-link" href="#admin-settings">⚙ &nbsp; Settings</a>
+      <a class="side-link back-store" href="index.html">↩ &nbsp; Back to store</a>
+    </aside>
+
+    <div class="admin-main">
+      <div class="admin-top">
+        <div>
+          <p class="eyebrow">MONDAY, DECEMBER 26, 2026</p>
+          <h1>Good morning, Ameer <span>✳</span></h1>
+          <p class="muted">Here's what's happening with your store today.</p>
+        </div>
+        <button class="primary-btn" id="adminAddProduct">＋ Add product</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card"><span>Total sales</span><b>$24,780</b><small class="positive">↗ 12.8% this month</small></div>
+        <div class="stat-card"><span>Total orders</span><b>1,245</b><small class="positive">↗ 8.2% this month</small></div>
+        <div class="stat-card"><span>Customers</span><b>3,456</b><small class="positive">↗ 12.7% this month</small></div>
+        <div class="stat-card"><span>Products</span><b id="adminProductCount">8</b><small class="muted">Across 3 categories</small></div>
+      </div>
+
+      <div class="admin-panels">
+        <section class="panel sales-panel">
+          <div class="panel-head">
+            <div><h3>Sales overview</h3><p class="muted">Your store performance</p></div>
+            <select><option>Last 7 days</option><option>Last 30 days</option></select>
+          </div>
+          <div class="chart">
+            <div class="chart-y"><span>$8k</span><span>$6k</span><span>$4k</span><span>$2k</span><span>$0</span></div>
+            <svg viewBox="0 0 650 220" preserveAspectRatio="none" aria-label="Sales chart">
+              <defs>
+                <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#c9a77a" stop-opacity=".35"/>
+                  <stop offset="1" stop-color="#c9a77a" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 170 C45 150 50 130 95 145 S150 95 190 115 S245 70 285 95 S340 120 380 75 S440 100 475 55 S530 75 565 35 S620 45 650 18 L650 220 L0 220Z" fill="url(#area)"/>
+              <path d="M0 170 C45 150 50 130 95 145 S150 95 190 115 S245 70 285 95 S340 120 380 75 S440 100 475 55 S530 75 565 35 S620 45 650 18" fill="none" stroke="#b78d5d" stroke-width="3" vector-effect="non-scaling-stroke"/>
+            </svg>
+          </div>
+          <div class="chart-x"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+        </section>
+
+        <section class="panel top-products">
+          <div class="panel-head">
+            <div><h3>Top products</h3><p class="muted">Best sellers this week</p></div>
+            <a href="products.html">View all</a>
+          </div>
+          <div id="topProductsList"></div>
+        </section>
+      </div>
+
+      <section class="panel orders-panel" id="admin-orders">
+        <div class="panel-head">
+          <div><h3>Recent orders</h3><p class="muted">A quick look at your latest activity</p></div>
+          <a href="#admin-orders">View all orders ↗</a>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th>ORDER</th><th>CUSTOMER</th><th>DATE</th><th>AMOUNT</th><th>STATUS</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>#SS-1048</td><td>Olivia Rhye</td><td>Dec 26, 2026</td><td>$128.00</td><td><span class="status delivered">Delivered</span></td></tr>
+              <tr><td>#SS-1047</td><td>Phoenix Baker</td><td>Dec 26, 2026</td><td>$84.50</td><td><span class="status processing">Processing</span></td></tr>
+              <tr><td>#SS-1046</td><td>Lana Steiner</td><td>Dec 25, 2026</td><td>$212.00</td><td><span class="status delivered">Delivered</span></td></tr>
+              <tr><td>#SS-1045</td><td>Demi Wilkinson</td><td>Dec 25, 2026</td><td>$56.00</td><td><span class="status pending">Pending</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal-wrap" id="modalWrap">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="close-btn modal-close" id="modalClose">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
